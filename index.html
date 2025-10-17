@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1 class="Calculator">calculator</h1>
+    <div>
+<input 
+            type="number"
+            class="form-input"
+            id="input1"
+            placeholder="введіть перше число"
+             >
+        </div>
+            <div>
+            <input 
+            type="number"
+            class="form-input"
+            id="input2"
+            placeholder="введіть друге число"
+             >
+        </div>
+        
+        <div class="btn-flex">
+            <button class="btn btn-plus" id="plus">+</button>
+            <button class="btn btn-minus" id="minus">-</button>
+            <button class="btn btn-mnojennya" id="mnojennya">*</button>
+            <button class="btn btn-dilennya" id="dilennya">:</button>                       
+        </div>
+<button class="btn btn-submit" id="submit">submit</button> 
+        <div class="text-result">
+            <h4>result</h4>
+            <div id="out-result">...</div>
+</div>
+
+
+        <script src="app.js"></script>
+</body>
+</html>
